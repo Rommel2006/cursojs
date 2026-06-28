@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="./ToDoList.css">
+    <script src="./ToDoList.js" defer></script> 
+</head>
+<body>
+    <div class="container">
+        <h1>Mi To-Do List</h1>
+
+        <form class="todo-form" onsubmit="return false;">
+            <div class="form-group">
+                <label for="task-name">Nombre de la Tarea:</label>
+                <input type="text" id="task-name" placeholder="Ej. Estudiar para Examen de Dinámica" required>
+            </div>
+
+            <div class="form-group">
+                <label for="task-desc">Descripción:</label>
+                <textarea id="task-desc" rows="2" placeholder="Detalles de la entrega o temas a revisar..."></textarea>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="task-time">Tiempo Estimado:</label>
+                    <input type="text" id="task-time" placeholder="Ej. 2 horas, 3 días">
+                </div>
+
+                <div class="form-group">
+                    <label for="task-importance">Importancia:</label>
+                    <select id="task-importance">
+                        <option value="Baja">Baja</option>
+                        <option value="Media">Media</option>
+                        <option value="Alta">Alta</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="button" class="btn-add">Agregar Tarea</button>
+        </form>
+
+        <div class="filters">
+            <button class="filter-btn active">Todas</button>
+            <button class="filter-btn">Pendientes</button>
+            <button class="filter-btn">Completadas</button>
+        </div>
+
+        <ul class="todo-list">
+            
+            <li class="todo-item">
+                <div class="todo-item-header">
+                    <div class="todo-title-area">
+                        <input type="checkbox">
+                        <p class="todo-title">Práctica de Programación</p>
+                    </div>
+                    <button class="btn-delete">Eliminar</button>
+                </div>
+                <p class="todo-desc">Subir los archivos fuentes y código modularizado al repositorio correspondiente.</p>
+                <div class="todo-meta">
+                    <span><strong>Tiempo:</strong> 1.5 horas</span>
+                    <span><strong>Importancia:</strong> <span class="badge badge-alta">Alta</span></span>
+                </div>
+            </li>
+
+            <li class="todo-item completed">
+                <div class="todo-item-header">
+                    <div class="todo-title-area">
+                        <input type="checkbox" checked>
+                        <p class="todo-title">Diseño de maquetación del proyecto</p>
+                    </div>
+                    <button class="btn-delete">Eliminar</button>
+                </div>
+                <p class="todo-desc">Crear bosquejos funcionales y definir la paleta de colores del CSS.</p>
+                <div class="todo-meta">
+                    <span><strong>Tiempo:</strong> Terminado</span>
+                    <span><strong>Importancia:</strong> <span class="badge badge-baja">Baja</span></span>
+                </div>
+            </li>
+
+        </ul>
+    </div>
+
+    <button class="scroll-top-btn" title="Ir al inicio">↑</button>
+
+</body>
+</html>
