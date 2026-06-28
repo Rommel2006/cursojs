@@ -22,7 +22,7 @@ const agregarTarea = () => {
     const tiempo = inputTime.value.trim();
     const importancia = selectImportance.value;
 
-    // Validador de campos vacíos o duplicados [cite: 10]
+    // Validador de campos vacíos o duplicados
     if (!nombre || !tiempo) {
         alert("Error: El nombre y el tiempo estimado son obligatorios.");
         return;
